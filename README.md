@@ -2,7 +2,7 @@
 
 The code for the Entrenology carousel and free guide **"Embedded Systems & Hardware Roadmap: How to Code Microcontrollers"**.
 
-Seven small projects that take you from your very first blinking light to the pattern that runs inside traffic lights, washing machines and robots. Every project comes in two versions, so you can use whichever board you have:
+Three starter projects that take you from your very first blinking light to reading buttons and knobs. Every project comes in two versions, so you can use whichever board you have:
 
 - `main.py` for the **Raspberry Pi Pico or Pico W**, written in MicroPython
 - a sketch in its own folder (for example `blink_arduino/blink_arduino.ino`) for the **Arduino Uno**, written in Arduino C++
@@ -14,10 +14,6 @@ Seven small projects that take you from your very first blinking light to the pa
 | `01-blink` | Blink the LED on the board | Your first program on a chip, outputs, timing |
 | `02-button` | A button that toggles a light | Inputs, pull-up resistors, debouncing |
 | `03-dimmer` | A knob that dims an LED | Analog input (ADC) and PWM output |
-| `04-temperature` | A temperature logger | Sensors, unit conversion, averaging noise away |
-| `05-servo` | A knob that steers a servo motor | Pulse widths, motor power, your first moving part |
-| `06-traffic-light` | A pedestrian crossing | State machines without blocking delays, the core of embedded programming |
-| `07-i2c-scanner` | Find every chip on an I2C bus | How sensors and screens talk to your board |
 
 Each file starts with a short comment that shows exactly how to wire it.
 
@@ -25,7 +21,6 @@ Each file starts with a short comment that shows exactly how to wire it.
 
 - A **Raspberry Pi Pico** (about $4–6) or an **Arduino Uno** (about $25 for the official board), and a USB cable that carries data, not only power
 - A breadboard, a few jumper wires, 2–3 LEDs, some 220–330 ohm resistors, one push button and one 10k potentiometer
-- For project 5, an SG90 micro servo. For project 7, any I2C module (for example a BME280 sensor or an SSD1306 OLED screen)
 
 A basic starter kit with all of this costs about $15–30.
 
@@ -85,7 +80,7 @@ Every MicroPython project here was run against a simulated board that fakes the 
 
 ## Want to go further?
 
-These seven projects are the free starting point. The book **Hardware From Scratch** is 30 real projects, step by step, in five levels from beginner to pro: a pedestrian crossing, a thermometer with a screen, a parking sensor, a keypad safe, two robot cars, a plant waterer, a door alarm that notifies your phone, bare-metal C, FreeRTOS, a self-balancing robot, a Raspberry Pi camera that follows movement, your own circuit board and a G-code drawing robot. Every project has the wiring, the complete code, the theory explained in plain English and a troubleshooting list. The book comes with the complete, tested code for all 30 projects as a ZIP file.
+These three projects are the free starting point. The book **Hardware From Scratch** is 30 real projects, step by step, in five levels from beginner to pro: a pedestrian crossing, a thermometer with a screen, a parking sensor, a keypad safe, two robot cars, a plant waterer, a door alarm that notifies your phone, bare-metal C, FreeRTOS, a self-balancing robot, a Raspberry Pi camera that follows movement, your own circuit board and a G-code drawing robot. Every project has the wiring, the complete code, the theory explained in plain English and a troubleshooting list. The book comes with the complete, tested code for all 30 projects as a ZIP file.
 
 👉 [entrenology.gumroad.com](https://entrenology.gumroad.com)
 
