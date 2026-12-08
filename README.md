@@ -21,10 +21,6 @@ Seven small projects that take you from your very first blinking light to the pa
 
 Each file starts with a short comment that shows exactly how to wire it.
 
-### The book's 30 projects
-
-The [`book`](book) folder holds the complete code for all 30 projects in **Hardware From Scratch**, from Project 1 (blink, then SOS) to Project 30 (a drawing robot that reads G-code), one folder per project. See [`book/README.md`](book/README.md) for the list.
-
 ## What you need
 
 - A **Raspberry Pi Pico** (about $4–6) or an **Arduino Uno** (about $25 for the official board), and a USB cable that carries data, not only power
@@ -85,11 +81,11 @@ Check the four wires first: power, GND, SDA and SCL. SDA and SCL swapped is the 
 
 ## How we tested this code
 
-Every MicroPython file in this repository was checked with `mpy-cross`, and the seven starter projects were also run against a simulated board that fakes the pins, the clock, the knob and the sensors, so we could check the logic, the debouncing and the state machine step by step. Every Arduino sketch was compiled for the Arduino Uno with the official Arduino tools. Small differences between boards can still happen. If something behaves differently on yours, send a message to [@entrenology](https://instagram.com/entrenology) on Instagram.
+Every MicroPython project here was run against a simulated board that fakes the pins, the clock, the knob and the sensors, so we could check the logic, the debouncing and the state machine step by step. Every Arduino sketch was compiled for the Arduino Uno with the official Arduino tools. Small differences between boards can still happen. If something behaves differently on yours, send a message to [@entrenology](https://instagram.com/entrenology) on Instagram.
 
 ## Want to go further?
 
-These seven projects are the free starting point. The book **Hardware From Scratch** is 30 real projects, step by step, in five levels from beginner to pro: a pedestrian crossing, a thermometer with a screen, a parking sensor, a keypad safe, two robot cars, a plant waterer, a door alarm that notifies your phone, bare-metal C, FreeRTOS, a self-balancing robot, a Raspberry Pi camera that follows movement, your own circuit board and a G-code drawing robot. Every project has the wiring, the complete code, the theory explained in plain English and a troubleshooting list. The code is all in the `book` folder; the explanations are in the book.
+These seven projects are the free starting point. The book **Hardware From Scratch** is 30 real projects, step by step, in five levels from beginner to pro: a pedestrian crossing, a thermometer with a screen, a parking sensor, a keypad safe, two robot cars, a plant waterer, a door alarm that notifies your phone, bare-metal C, FreeRTOS, a self-balancing robot, a Raspberry Pi camera that follows movement, your own circuit board and a G-code drawing robot. Every project has the wiring, the complete code, the theory explained in plain English and a troubleshooting list. The book comes with the complete, tested code for all 30 projects as a ZIP file.
 
 👉 [entrenology.gumroad.com](https://entrenology.gumroad.com)
 
